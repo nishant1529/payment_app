@@ -1,0 +1,77 @@
+# ============================================
+# Android / Kotlin / Gradle
+# ============================================
+
+*.iml
+.gradle/
+build/
+local.properties
+
+# Android Studio
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated folders
+/captures
+.externalNativeBuild
+.cxx
+
+# Keystore files (IMPORTANT: never commit signing keys)
+*.jks
+*.keystore
+*.pem
+
+# Gradle Wrapper (keep the jar!)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Logs
+*.log
+
+# APK / AAB outputs
+*.apk
+*.ap_
+*.aab
+
+# Crash logs
+hs_err_pid*
+
+# Jetpack Compose compiler artifacts
+*.kotlin_module
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# Kotlin build cache
+.kotlinc/
+
+# ============================================
+# VS Code (if you open Android project there)
+# ============================================
+.vscode/
+
+# ============================================
+# Optional: Ignore fastlane (if not used)
+# ============================================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# ============================================
+# Optional: Ignore Firebase configs (if needed)
+# ============================================
+google-services.json
+GoogleService-Info.plist

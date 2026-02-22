@@ -1,0 +1,54 @@
+# ============================================
+# Android App Module .gitignore
+# ============================================
+
+# Build outputs
+build/
+generated/
+intermediates/
+outputs/
+tmp/
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# Local configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# Kotlin build cache
+.kotlinc/
+
+# Jetpack Compose compiler artifacts
+*.kotlin_module
+
+# ============================================
+# Android Studio / IntelliJ
+# ============================================
+*.iml
+.idea/
+
+# ============================================
+# VS Code (if opened here)
+# ============================================
+.vscode/
