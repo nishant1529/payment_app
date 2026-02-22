@@ -88,5 +88,8 @@ The app communicates with the Kotlin Azure Functions backend.
 - AndroidX Lifecycle
 - Kotlin Coroutines
 
+---
 
+### Backend App
+<a href="https://github.com/nishant1529/kotlin-azure-functions-payments">Bankend App (kotlin-azure-functions-payments)</a>
 
